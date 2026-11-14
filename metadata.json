@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix SeedLab – Germination Analysis Tool",
+  "description": "Scientific plant biotechnology dashboard for seed germination experiments, AOSA index calculation, cumulative curves, 3D Petri dish visualization, and AI seed scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
